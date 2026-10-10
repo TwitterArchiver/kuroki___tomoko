@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-10-10T08:29:05",
+  "last_updated": "2026-10-10T08:29:25",
   "html": {
     "https://web.archive.org/web/20260212101541if_/https://twitter.com/KUROKI___TOMOKO/status/2021890947286806621": {
       "status": "done",
@@ -2879,13 +2879,13 @@
       "miss_count": 3
     },
     "https://pbs.twimg.com/profile_images/2020186284996849668/hmFH2EdV_normal.jpg": {
-      "status": "failed",
+      "status": "failed_all",
       "referenced_by": [
         "20260209102225_twitter_com_KUROKI___TOMOKO_status_2020805477626491176.json"
       ],
-      "last_updated": "2026-09-18T17:45:09",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260209102225if_/https://pbs.twimg.com/profile_images/2020186284996849668/hmFH2EdV_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f9c193a5cd0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 8
+      "last_updated": "2026-10-10T08:29:20",
+      "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20260209102225if_/https://pbs.twimg.com/profile_images/2020186284996849668/hmFH2EdV_normal.jpg",
+      "miss_count": 9
     },
     "https://pbs.twimg.com/profile_images/1906654089674637312/vujfW42O_normal.jpg": {
       "status": "done",
@@ -2895,13 +2895,13 @@
       "last_updated": "2026-07-28T14:10:44"
     },
     "https://pbs.twimg.com/profile_images/2020947792492142592/j3YbZcfs_normal.jpg": {
-      "status": "failed",
+      "status": "failed_all",
       "referenced_by": [
         "20260211130152_twitter_com_KUROKI___TOMOKO_status_2021570379542581323.json"
       ],
-      "last_updated": "2026-09-18T17:45:11",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260211130152if_/https://pbs.twimg.com/profile_images/2020947792492142592/j3YbZcfs_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f9c193a7aa0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 8
+      "last_updated": "2026-10-10T08:29:20",
+      "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20260211130152if_/https://pbs.twimg.com/profile_images/2020947792492142592/j3YbZcfs_normal.jpg",
+      "miss_count": 9
     },
     "https://pbs.twimg.com/profile_images/2009065279201095680/OWiNletC_normal.jpg": {
       "status": "done",
@@ -2911,13 +2911,13 @@
       "last_updated": "2026-07-28T14:10:43"
     },
     "https://pbs.twimg.com/profile_images/2019625641898045445/xm8-9vQj_normal.jpg": {
-      "status": "failed",
+      "status": "failed_all",
       "referenced_by": [
         "20260211155921_twitter_com_KUROKI___TOMOKO_status_2021615045147304128.json"
       ],
-      "last_updated": "2026-09-18T17:45:13",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260211155921if_/https://pbs.twimg.com/profile_images/2019625641898045445/xm8-9vQj_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f9c193a7f20>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 6
+      "last_updated": "2026-10-10T08:29:20",
+      "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20260211155921if_/https://pbs.twimg.com/profile_images/2019625641898045445/xm8-9vQj_normal.jpg",
+      "miss_count": 7
     },
     "https://pbs.twimg.com/profile_images/2003709335646666754/F6wCyvYX_normal.jpg": {
       "status": "done",
@@ -2958,9 +2958,9 @@
         "20260215142622_twitter_com_KUROKI___TOMOKO_status_2023041197909082156.json",
         "20260308125916_twitter_com_KUROKI___TOMOKO_status_2030629425566699697.json"
       ],
-      "last_updated": "2026-09-18T17:45:16",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260308125916if_/https://pbs.twimg.com/profile_images/2003359414171127808/qr6PQvyn_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f9c1933e5a0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 7
+      "last_updated": "2026-10-10T08:29:25",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260308125916if_/https://pbs.twimg.com/profile_images/2003359414171127808/qr6PQvyn_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f8efdd2ff50>: Failed to establish a new connection: [Errno 111] Connection refused'))",
+      "miss_count": 9
     },
     "https://pbs.twimg.com/profile_images/2000859063031357440/HgG29lUb_normal.jpg": {
       "status": "done",
@@ -3012,13 +3012,13 @@
       "last_updated": "2026-07-28T14:10:43"
     },
     "https://pbs.twimg.com/profile_images/2006724944260890624/QLkEQWpH_normal.jpg": {
-      "status": "failed",
+      "status": "failed_all",
       "referenced_by": [
         "20260306174630_twitter_com_KUROKI___TOMOKO_status_2029976931224232000.json"
       ],
-      "last_updated": "2026-09-18T17:45:18",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260306174630if_/https://pbs.twimg.com/profile_images/2006724944260890624/QLkEQWpH_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f9c193a4a40>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 7
+      "last_updated": "2026-10-10T08:29:20",
+      "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20260306174630if_/https://pbs.twimg.com/profile_images/2006724944260890624/QLkEQWpH_normal.jpg",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/profile_images/2021872576193343490/Ara_bImP_normal.jpg": {
       "status": "done",
@@ -3043,13 +3043,13 @@
       "last_updated": "2026-07-28T14:10:44"
     },
     "https://pbs.twimg.com/profile_images/2036303495939420160/A4FA3pzV_normal.jpg": {
-      "status": "failed",
+      "status": "failed_all",
       "referenced_by": [
         "20260326032821_twitter_com_KUROKI___TOMOKO_status_2037008729267462313.json"
       ],
-      "last_updated": "2026-09-18T17:45:21",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260326032821if_/https://pbs.twimg.com/profile_images/2036303495939420160/A4FA3pzV_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f9c193a7650>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 7
+      "last_updated": "2026-10-10T08:29:22",
+      "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20260326032821if_/https://pbs.twimg.com/profile_images/2036303495939420160/A4FA3pzV_normal.jpg",
+      "miss_count": 8
     },
     "https://pbs.twimg.com/profile_images/1997302037944627200/F4mGNbtC_normal.jpg": {
       "status": "done",
@@ -3574,15 +3574,15 @@
       "last_updated": "2026-08-28T23:38:28"
     },
     "https://pbs.twimg.com/profile_images/2082197163866808320/r52jpCR6_normal.jpg": {
-      "status": "failed",
+      "status": "failed_all",
       "referenced_by": [
         "20260728202849_twitter_com_kuroki___tomoko_status_2082201635493999088.json",
         "20260728202918_twitter_com_kuroki___tomoko_status_2082201754981277812.json",
         "20260728203236_twitter_com_kuroki___tomoko_status_2082202583834542353.json"
       ],
-      "last_updated": "2026-09-18T17:45:23",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260728203236if_/https://pbs.twimg.com/profile_images/2082197163866808320/r52jpCR6_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f9c193a6db0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 4
+      "last_updated": "2026-10-10T08:29:20",
+      "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20260728203236if_/https://pbs.twimg.com/profile_images/2082197163866808320/r52jpCR6_normal.jpg",
+      "miss_count": 5
     },
     "https://pbs.twimg.com/profile_images/2064003232154951681/HwdMvkLp_normal.jpg": {
       "status": "done",
@@ -4239,7 +4239,7 @@
       "miss_count": 8
     },
     "20260209102225_twitter_com_KUROKI___TOMOKO_status_2020805477626491176.json": {
-      "status": "failed",
+      "status": "failed_all",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -4248,7 +4248,7 @@
           "https://pbs.twimg.com/profile_images/2020186284996849668/hmFH2EdV_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-10T08:29:05",
+      "last_updated": "2026-10-10T08:29:20",
       "miss_count": 8
     },
     "20260211125557_twitter_com_KUROKI___TOMOKO_status_2021568892330807339.json": {
@@ -4524,7 +4524,7 @@
       "miss_count": 2
     },
     "20260306174630_twitter_com_KUROKI___TOMOKO_status_2029976931224232000.json": {
-      "status": "failed",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HCrYPSuaUAUFQL1.jpg"
@@ -4535,7 +4535,7 @@
           "https://pbs.twimg.com/profile_images/2006724944260890624/QLkEQWpH_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-10T08:29:05",
+      "last_updated": "2026-10-10T08:29:20",
       "miss_count": 8
     },
     "20260306175814_twitter_com_KUROKI___TOMOKO_status_2029979885792547215.json": {
@@ -4687,7 +4687,7 @@
       "miss_count": 2
     },
     "20260326032821_twitter_com_KUROKI___TOMOKO_status_2037008729267462313.json": {
-      "status": "failed",
+      "status": "failed_all",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -4696,7 +4696,7 @@
           "https://pbs.twimg.com/profile_images/2036303495939420160/A4FA3pzV_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-10T08:29:05",
+      "last_updated": "2026-10-10T08:29:22",
       "miss_count": 8
     },
     "20260327220518_twitter_com_KUROKI___TOMOKO_status_2037652206480974110.json": {
@@ -5486,7 +5486,7 @@
       "last_updated": "2026-08-28T23:30:51"
     },
     "20260728202849_twitter_com_kuroki___tomoko_status_2082201635493999088.json": {
-      "status": "failed",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HOVrVi-asAEHazR.jpg"
@@ -5497,11 +5497,11 @@
           "https://pbs.twimg.com/profile_images/2082197163866808320/r52jpCR6_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-10T08:29:05",
+      "last_updated": "2026-10-10T08:29:20",
       "miss_count": 4
     },
     "20260728202918_twitter_com_kuroki___tomoko_status_2082201754981277812.json": {
-      "status": "failed",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HOVrVi-asAEHazR.jpg"
@@ -5512,7 +5512,7 @@
           "https://pbs.twimg.com/profile_images/2082197163866808320/r52jpCR6_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-10T08:29:05",
+      "last_updated": "2026-10-10T08:29:20",
       "miss_count": 4
     },
     "20260728203147_twitter_com_kuroki___tomoko_status_2082202381635506298.json": {
@@ -5527,7 +5527,7 @@
       "last_updated": "2026-08-28T23:30:51"
     },
     "20260728203236_twitter_com_kuroki___tomoko_status_2082202583834542353.json": {
-      "status": "failed",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -5536,7 +5536,7 @@
           "https://pbs.twimg.com/profile_images/2082197163866808320/r52jpCR6_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-10T08:29:05",
+      "last_updated": "2026-10-10T08:29:20",
       "miss_count": 4
     },
     "20260728204240_twitter_com_kuroki___tomoko_status_2082205119740092555.json": {
