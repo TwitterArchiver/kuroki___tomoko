@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-09T14:51:30",
+  "last_updated": "2026-12-09T14:51:58",
   "html": {
     "https://web.archive.org/web/20260212101541if_/https://twitter.com/KUROKI___TOMOKO/status/2021890947286806621": {
       "status": "done",
@@ -2953,14 +2953,14 @@
       "miss_count": 5
     },
     "https://pbs.twimg.com/profile_images/2003359414171127808/qr6PQvyn_normal.jpg": {
-      "status": "failed",
+      "status": "failed_all",
       "referenced_by": [
         "20260215142622_twitter_com_KUROKI___TOMOKO_status_2023041197909082156.json",
         "20260308125916_twitter_com_KUROKI___TOMOKO_status_2030629425566699697.json"
       ],
-      "last_updated": "2026-10-10T08:29:25",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260308125916if_/https://pbs.twimg.com/profile_images/2003359414171127808/qr6PQvyn_normal.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f8efdd2ff50>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 9
+      "last_updated": "2026-12-09T14:51:58",
+      "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20260308125916if_/https://pbs.twimg.com/profile_images/2003359414171127808/qr6PQvyn_normal.jpg",
+      "miss_count": 10
     },
     "https://pbs.twimg.com/profile_images/2000859063031357440/HgG29lUb_normal.jpg": {
       "status": "done",
@@ -4366,7 +4366,7 @@
       "miss_count": 10
     },
     "20260215142622_twitter_com_KUROKI___TOMOKO_status_2023041197909082156.json": {
-      "status": "failed",
+      "status": "failed_all",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -4375,7 +4375,7 @@
           "https://pbs.twimg.com/profile_images/2003359414171127808/qr6PQvyn_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-09T14:51:30",
+      "last_updated": "2026-12-09T14:51:58",
       "miss_count": 10
     },
     "20260215142849_twitter_com_KUROKI___TOMOKO_status_2023041812626330104.json": {
@@ -4632,7 +4632,7 @@
       "miss_count": 2
     },
     "20260308125916_twitter_com_KUROKI___TOMOKO_status_2030629425566699697.json": {
-      "status": "failed",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -4642,7 +4642,7 @@
           "https://pbs.twimg.com/profile_images/2003359414171127808/qr6PQvyn_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-09T14:51:30",
+      "last_updated": "2026-12-09T14:51:58",
       "miss_count": 10
     },
     "20260308130449_twitter_com_KUROKI___TOMOKO_status_2030630820768362983.json": {
